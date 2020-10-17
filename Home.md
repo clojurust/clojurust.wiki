@@ -1,4 +1,3 @@
 # Welcome to the ClojuRust wiki!
 
-## Subjects
-[Translating Java Code to Rust](translation.md)
+Here is the documentation about Clojurust developpement.
