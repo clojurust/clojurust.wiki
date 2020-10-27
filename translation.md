@@ -1,7 +1,22 @@
 # Translating Java Code to Rust
-
-## Adding Object-like Rust
-
-Struct | Description 
----- | ---- 
-[Object](Object.rs) | Manage homomorphy across all Clojure objects 
+* There are already some partial implementations.
+  * [ClojureRS](https://github.com/clojure-rs/ClojureRS).
+  * [MAL (make a lisp) Rust version](https://github.com/kanaka/mal/tree/master/impls/rust).
+  * [Ketos is a Lisp dialect compiled to bytecode and interpreted by pure Rust code](https://github.com/murarth/ketos).
+* Some difficulties
+  * We should use ARc to improve threading changes.
+  * Implementation of Clojure protocols with class, traits, functions dispatch, and type coercion at the object trait level.
+  * This should be implemented with macros for ease of programming, and code generation.
+  * Implementation of RT calls.
+  * Base Object class doesn't exist create a trait? generic struct?
+  * For type coertion T -> S w/o v-table problem: 
+    * [downcast-rs](https://crates.io/crates/downcast-rs).
+    * [oso](https://www.osohq.com/post/rust-reflection-pt-1).
+    * [Rust compile time reflection](https://www.xspdf.com/resolution/50722130.html).
+    * [reflect](https://github.com/8BitMate/reflect).
+  * For Dynamic Casting for Trait.
+    * [Dynamic Casting for Traits](http://idubrov.name/rust/2018/06/16/dynamic-casting-traits.html).
+    * [query_interface. Implement Object](https://docs.rs/query_interface/0.3.5/query_interface/index.html).
+  * For all data structures, it's possible to use the excellent crate from _Bodil Stokke, Esq._
+    * [Immutable Data Structures for Rust, Rc version](https://crates.io/crates/im-rc).
+    * [Immutable Data Structures for Rust, Arc version](https://crates.io/crates/im).

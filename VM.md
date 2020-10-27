@@ -1,0 +1,6 @@
+# Test a way to have a VM based on a FORTH system
+* Could be a solution, but slow.
+* The JVM is a stack machine too. so... ;)
+* Easy dynamic loading. but not for external libraries with Rust interface.
+* Easy compilation.
+
