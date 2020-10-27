@@ -1,4 +1,4 @@
-* [Home](Home.md)
-* * [Translation](translation.md)
-* * [Object](Object.md)
-* * [Number](Number.md)
+* [Home](Home)
+* * [Translation](translation)
+* * [Object](Object)
+* * [Number](Number)
