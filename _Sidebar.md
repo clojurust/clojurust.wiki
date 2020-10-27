@@ -1,4 +1,4 @@
-* [Home](Home.rs)
-* * [Translation](http://github.com/ivanpierre/clojurust/wiki/Translation/translation.md)
-* * [Object](http://github.com/ivanpierre/clojurust/wiki/Translation/Object.md)
-* * [Number](http://github.com/ivanpierre/clojurust/wiki/Translation/Number.md)
+* [Home](Home.md)
+* * [Translation](Translation/translation.md)
+* * [Object](Translation/Object.md)
+* * [Number](Translation/Number.md)
