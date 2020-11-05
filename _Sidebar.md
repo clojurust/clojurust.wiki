@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Translation](Translate)
+  * [Internal Object Model](Internal)
 * * [Object](Object)
 * * [Number](Number)
 * [Clojure Interpreter](Interpreter)
