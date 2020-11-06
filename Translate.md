@@ -16,7 +16,7 @@
       * Definition array on values
       * Create am enum of value types for this database.
       * This permits to update dynamically all data structure in run time.
-    * Old ideas (deprecated)
+    * Old ideas (deprecated but kept for possible future usage)
       * For type coertion T -> S w/o v-table problem: 
         * [downcast-rs](https://crates.io/crates/downcast-rs).
         * [oso](https://www.osohq.com/post/rust-reflection-pt-1).

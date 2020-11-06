@@ -1,14 +1,22 @@
 # Internal Object Model
+This will be used for both _compile time_ and _run time_.
+
+## Compile time
+Values are created to generate code, constants for runtime calls,
+expand macros, verify code.
+
+:interrobang: We have to match multiple definitions, with one key!!!
+for example macro and function redefinition. Use gensym?
 
 ## Collections
-The `im` crate will be used to store the informations
+The `im` crate will be used to store the informations.
 
 ## Keywords 
 This is a translation array of unique strings to unique numeric
 keys# a similar array gives the String equivalent of any key#.
-* Keywords: array of `String`s. Index is key#.
+* Keywords: array of `String`s. :key: is key#.
 * KeyMap: map of 
-  * Keyword: `Strings` 
+  * :key: Keyword: `Strings` 
   * Key#: `usize` (?)
 
 Keywords are utf8 chars and use the same validation process as Clojure one for symbols.
@@ -42,15 +50,14 @@ All numeric values
 
 ### Strings
 All Strings
-* String
-* Regex
-* StringBuffer (?)
+* String String
+* Regex Regex
 
 ### Protocol
 Equivalent of Interface
 
-### Implementation
-* 
+### Function Description
+
 
 ### Function
 This contains all implementation of a function with various arrities
@@ -58,4 +65,5 @@ This contains all implementation of a function with various arrities
   * Value Type: key# of implementing class    
   * array of Implementations.
 
-### Collections
+### Implementation
+
