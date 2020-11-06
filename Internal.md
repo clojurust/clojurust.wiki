@@ -19,9 +19,9 @@ The `im` crate will be used to store the informations.
 ## Keywords 
 This is a translation array of unique strings to unique numeric
 keys# a similar array gives the String equivalent of any key#.
-* Keywords: array of `String`s. :key: is key#.
+* Keywords: array of `String`s. the index is the :key:.
 * KeyMap: map of 
-  * :key: Keyword: `Strings` 
+  * Keyword: `Strings` is the :key:.
   * Key#: `usize` (?)
 
 Keywords are utf8 chars and use the same validation process as Clojure one for symbols.
@@ -33,7 +33,7 @@ Created Strings are immutables and maping to index too.
 ## Object
 Object store typed data. They should be referenced by `Arc` :interrobang:.
 * Value type: key#
-* Data: (A)Rc<std::Ptr>
+* Data: (A)Rc\<std::Ptr\>
 
 ## ValueType enum
 These are the base types used by the Clojure core and permit to access
@@ -41,13 +41,24 @@ data and functions of the Rust base values. Subsequent defined types
 and protocols will be defined in higher level descriptions.
 
 ### Class
-Data description
+Data structure description
+* key# as a :key: as URL of Class
+* Array of functions
+* array of Getter/Setter linked to members
+
+### Graph of Hierarchies
+Describe graph of links between Classes, Protocols heritage.
 
 ### Protocol
-Equivalent of Interface
+Equivalent to Interface in the Clojure world.
 
-### Function Template
-Gives the template of a function
+### `FunctionTemplate`
+Gives all the functions templates.
+* `templates`: array of `FunctionTemplate`. the index is the :key:.
+* `template_map`: map of 
+  * Keyword: `FunctionTemplate` is the :key:.
+  * Key#: `usize` (?)
+
 
 ### Function
 This contains all implementation of a function with various arrities
@@ -58,4 +69,4 @@ This contains all implementation of a function with various arrities
 * Setter:
 
 ### Function Implementation
-Links a Function Template to an actual function pointer
+Links a Function Template to an actual function :key:
