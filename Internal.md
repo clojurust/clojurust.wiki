@@ -16,13 +16,13 @@ Used to ease the Clojure Rust core, cxrates, and dynamic binding.
 ## Collections
 The `im` crate will be used to store the informations.
 
-## Keywords 
+## `Keywords` 
 This is a translation array of unique strings to unique numeric
 keys# a similar array gives the String equivalent of any key#.
 * Keywords: array of `String`s. the index is the :key:.
 * KeyMap: map of 
-  * Keyword: `Strings` is the :key:.
-  * Key#: `usize` (?)
+  * `keyword`: `Strings` is the :key:.
+  * `key`: `usize` (?)
 
 Keywords are utf8 chars and use the same validation process as Clojure one for symbols.
 
@@ -30,43 +30,50 @@ Syntax: [`char`+[.`char`+]*/]`char`+
 
 Created Strings are immutables and maping to index too.
 
-## Object
-Object store typed data. They should be referenced by `Arc` :interrobang:.
-* Value type: key#
-* Data: (A)Rc\<std::Ptr\>
+## `Object`
+Objects stores typed data. They should be referenced by `Arc` :interrobang:.
 
-## ValueType enum
+Data are stored as a raw pointers: https://doc.rust-lang.org/beta/std/primitive.pointer.html
+* Value type: key#
+* Data: (A)Rc\<*const u8\>
+
+## `ValueType` enum
 These are the base types used by the Clojure core and permit to access
 data and functions of the Rust base values. Subsequent defined types
 and protocols will be defined in higher level descriptions.
 
-### Class
+### `Class`
 Data structure description
-* key# as a :key: as URL of Class
-* Array of functions
-* array of Getter/Setter linked to members
+* `name`: URL of Class through keywords index :key:.
+* `super`: Super class
+* `functions`: Array of `Function`s, and `Getter`s, `Setter`s.
 
 ### Graph of Hierarchies
 Describe graph of links between Classes, Protocols heritage.
 
-### Protocol
+### `Protocol`
 Equivalent to Interface in the Clojure world.
+* `protocols` array of protocols.
+  * `name`: as index of keyword.
+  * `classes`: array of `Class`es as name of `Class` as keyword index. 
 
-### `FunctionTemplate`
-Gives all the functions templates.
-* `templates`: array of `FunctionTemplate`. the index is the :key:.
-* `template_map`: map of 
-  * Keyword: `FunctionTemplate` is the :key:.
-  * Key#: `usize` (?)
+### `FunctionDeclaration`
+Gives all the functions declarations (w/o names).
+* `declarations`: array of `FunctionDeclaration`. the index is the :key:.
+* `declaration_map`: map of 
+  * `declaration`: `FunctionDeclaration` is the :key:.
+  * `key`: `usize` index of declaration :key:.
 
+### `Function`
+This contains all implementation of a function with various arrities.
+* `name`: `usize` index of keyword for function name :key:.
+* `implementation`: array of `Implementation`s.
 
-### Function
-This contains all implementation of a function with various arrities
-* IFn:
-  * Value Type: key# of Function Implemention    
-  * array of Implementations.
+### `Member`
+This contain access to member values of a Class.
+* name: `usize` index of keyword for member name :key:.
 * Getter:
 * Setter:
 
-### Function Implementation
-Links a Function Template to an actual function :key:
+### `Implementation`
+Links a Function Templates to actual functions.
