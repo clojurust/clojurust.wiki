@@ -16,12 +16,12 @@ Used to ease the Clojure Rust core, cxrates, and dynamic binding.
 ## Collections
 The `im` crate will be used to store the informations.
 
-## `Keywords` 
+## `KEYWORD` and `KEY_MAP` 
 This is a translation array of unique strings to unique numeric
 keys# a similar array gives the String equivalent of any key#.
-* Keywords: array of `String`s. the index is the :key:.
-* KeyMap: map of 
-  * `keyword`: `Strings` is the :key:.
+* `KEYWORDS`: array of `String`s. the index is the :key:.
+* `KEY_MAP`: map of 
+  * `keyword`: `String` is the :key:.
   * `key`: `usize` (?)
 
 Keywords are utf8 chars and use the same validation process as Clojure one for symbols.
@@ -46,7 +46,7 @@ and protocols will be defined in higher level descriptions.
 Data structure description
 * `name`: URL of Class through keywords index :key:.
 * `super`: Super class
-* `functions`: Array of `Function`s, and `Getter`s, `Setter`s.
+* `functions`: map  `Function`s, and `Members`s.
 
 ### Graph of Hierarchies
 Describe graph of links between Classes, Protocols heritage.
@@ -57,23 +57,21 @@ Equivalent to Interface in the Clojure world.
   * `name`: as index of keyword.
   * `classes`: array of `Class`es as name of `Class` as keyword index. 
 
-### `FunctionDeclaration`
-Gives all the functions declarations (w/o names).
-* `declarations`: array of `FunctionDeclaration`. the index is the :key:.
-* `declaration_map`: map of 
-  * `declaration`: `FunctionDeclaration` is the :key:.
-  * `key`: `usize` index of declaration :key:.
-
 ### `Function`
 This contains all implementation of a function with various arrities.
 * `name`: `usize` index of keyword for function name :key:.
 * `implementation`: array of `Implementation`s.
 
+### `Method`
+This contains all implementation of a method with various arrities.
+* `name`: `usize` index of keyword for function name :key:.
+* `implementation`: array of `Implementation`s.
+
 ### `Member`
 This contain access to member values of a Class.
-* name: `usize` index of keyword for member name :key:.
-* Getter:
-* Setter:
+* `name`: `usize` index of keyword for member name :key:.
+* `getter`: `Implementation` of getter.
+* `setter`: `Implementation` of setter.
 
 ### `Implementation`
 Links a Function Templates to actual functions.
