@@ -13,10 +13,14 @@ for example macro and function redefinition. Use gensym? AOT?
 * Run-Time
 Used to ease the Clojure Rust core, cxrates, and dynamic binding.
 
+* Documentation
+The created structures are documented in the source code and so
+accessible in the rust documentation of the clojurust crate.
+
 ## Collections
 The `im` crate will be used to store the informations.
 
-## `KEYWORD` and `KEY_MAP` 
+### `KEYWORD` and `KEY_MAP` : `clojure::rust::keyword`
 This is a translation array of unique strings to unique numeric
 keys# a similar array gives the String equivalent of any key#.
 * `KEYWORDS`: array of `String`s. the index is the :key:.
@@ -30,14 +34,14 @@ Syntax: [`char`+[.`char`+]*/]`char`+
 
 Created Strings are immutables and maping to index too.
 
-## `Object`
+### `Object` : `clojure::rust::object`
 Objects stores typed data. They should be referenced by `Arc` :interrobang:.
 
 Data are stored as a raw pointers: https://doc.rust-lang.org/beta/std/primitive.pointer.html
 * Value type: key#
 * Data: (A)Rc\<*const u8\>
 
-## `ValueType` enum
+### `ValueType` enum
 These are the base types used by the Clojure core and permit to access
 data and functions of the Rust base values. Subsequent defined types
 and protocols will be defined in higher level descriptions.
