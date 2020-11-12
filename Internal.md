@@ -13,9 +13,16 @@ for example macro and function redefinition. Use gensym? AOT?
 * Run-Time
 Used to ease the Clojure Rust core, cxrates, and dynamic binding.
 
-* Documentation
+## Documentation
+WIP: New menu structure, not completely implemented, so links missing for now... ;)
+
 The created structures are documented in the source code and so
 accessible in the rust documentation of the clojurust crate.
+
+This temporary wiki will be integrated in the Rust documentation as 
+in envolve in a more definitive version. This wiki is a description of
+moving ideas, with history. It will perhaps be kept as is, as a 
+representation of the project structure.
 
 ## Collections
 The `im` crate will be used to store the informations.
@@ -39,21 +46,24 @@ Objects stores typed data. They should be referenced by `Arc` :interrobang:.
 
 Data are stored as a raw pointers: https://doc.rust-lang.org/beta/std/primitive.pointer.html
 * Value type: key#
-* Data: (A)Rc\<*const u8\>
+* Data: (A)Rc\<*const u8\>, perhaps <*const ()> as simili void *
+equivalent.
 
 ### `ValueType` enum
 These are the base types used by the Clojure core and permit to access
 data and functions of the Rust base values. Subsequent defined types
-and protocols will be defined in higher level descriptions.
+and protocols are defined in higher level descriptions.
+
+These are in limited numbers as base structures of Clojure objects, the
+subsequents are defined as `Class`es and `Protocol`s. So the dynamic
+possibilities are open. The `enum` way is locked and so unusable...
 
 ### `Class`
 Data structure description
 * `name`: URL of Class through keywords index :key:.
-* `super`: Super class
-* `functions`: map  `Function`s, and `Members`s.
-
-### Graph of Hierarchies
-Describe graph of links between Classes, Protocols heritage.
+* `super`: Super class. Heritency, is TBD.
+* `functions` (sic, should be better named): map of keyword index 
+to `Function`s, and `Members`s.
 
 ### `Protocol`
 Equivalent to Interface in the Clojure world.
