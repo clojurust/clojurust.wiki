@@ -2,7 +2,9 @@
 
 A proof of concept version of Clojure in Rust.
 
-Here is the documentation about Clojurust developpement.
+This is a WIP in pre-pre-pre alpha...
+
+Here is the documentation about Clojurust developement.
 # ClojuRust
 
 ## Goals

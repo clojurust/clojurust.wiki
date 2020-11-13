@@ -1,7 +1,7 @@
 # Translating Java Code to Rust
 * There are already some partial implementations.
-  * [ClojureRS](https://github.com/clojure-rs/ClojureRS).
-  * [MAL (make a lisp) Rust version](https://github.com/kanaka/mal/tree/master/impls/rust).
+  * [ClojureRS, a Rust implementation of Clojure](https://github.com/clojure-rs/ClojureRS).
+  * [MAL (make a lisp) Rust version, some Clojure way](https://github.com/kanaka/mal/tree/master/impls/rust).
   * [Ketos is a Lisp dialect compiled to bytecode and interpreted by pure Rust code](https://github.com/murarth/ketos).
 * Some difficulties
   * We should use ARc to improve threading changes.
@@ -14,7 +14,7 @@
       * Create a map of String/Key# for keywords.
       * Key# incremental index on definition array index.
       * Definition array on values
-      * Create am enum of value types for this database.
+      * Create an enum of value types for this database.
       * This permits to update dynamically all data structure in run time.
     * Old ideas (deprecated but kept for possible future usage)
       * For type coertion T -> S w/o v-table problem: 
