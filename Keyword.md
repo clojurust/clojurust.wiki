@@ -1,4 +1,4 @@
-# `KEYWORD` and `KEY_MAP` : `clojure::rust::keyword`
+# `KEYWORDS` and `KEY_MAP`: `clojure::rust::keyword`
 This is an array of unique strings indexed by `usize`
 keys#. A reverse map gives the numeric equivalent of any Keyword.
 * `KEYWORDS`: array of `String`s. the index is the :key:.

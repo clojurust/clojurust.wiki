@@ -1,4 +1,4 @@
-# `Class`
+# `Class`: clojure::rust::class
 Data structure description
 * `name`: URL of Class through keywords index :key:.
 * `super`: Super class. Heritency, is TBD.

@@ -8,6 +8,7 @@ Here is the documentation about Clojurust developement.
 # ClojuRust
 
 ## Goals
+* [Define an internal object model](Internal)
 * [Translate Clojure java code to Rust.](Translate)
 * [Test a way to have an interpreter of Clojure code.](Interpreter)
 * [Test a way to have a VM based on a FORTH system.](VM)

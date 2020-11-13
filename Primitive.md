@@ -1,4 +1,4 @@
-# `Primitive` enum
+# `Primitive` enum: clojure::rust::primitive
 These are the base types used by the Clojure core and permit to access
 data and functions of the Rust base values. Subsequent defined types
 and protocols are defined in higher level descriptions.
