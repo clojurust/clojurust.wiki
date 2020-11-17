@@ -1,2 +1,2 @@
 # `Implementation`
-Links a Function Templates to actual functions.
+Link Function Templates to actual functions.
