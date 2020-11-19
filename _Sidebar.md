@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Internal Object Model](Internal)
   * [Primitive enum](Primitive)
-  * [Keyword](Keyword)
+  * [Keywords](Keywords)
   * [Class](Class)
     * [Member](Member)
     * [Method](Method)
