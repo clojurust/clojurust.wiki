@@ -11,11 +11,12 @@ All these data are private and are only accessible by the
 
 This is an array of unique strings indexed by `usize`
 keys. A reverse map gives the numeric equivalent of any string.
-* `keywords_vect`: array of `&'static str`s. the index is the :key:.
-* `keywords_map`: map of 
-  * key: `String`.
+* `vect`: array of `&'static str`s. the index is the :key:.
+* `map`: map of 
+  * key: `&'static str`.
   * value: `usize` index of vect position of key.
 
 Keywords are `utf8` `&'static str`. they are immutable and the maping to index too.
 
+Multithreading access is managed through RwLock to enable multi-read and single write.
 
