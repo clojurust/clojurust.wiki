@@ -9,7 +9,7 @@
   * [Protocol](Protocol)
   * [Function](Function) 
   * [Object](Object)
-  * [Global definitiobs](State)
+  * [Global Rust Objects](RustObj)
 * [Translation](Translate)
 * [Clojure Interpreter](Interpreter)
 * [Virtual Machine in FORTH](VM)
