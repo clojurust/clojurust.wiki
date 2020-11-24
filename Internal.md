@@ -23,18 +23,16 @@ moving ideas, with history. It will perhaps be kept as is, as a
 representation of the project structure.
 
 ## Collections: Vector, Map, Set
-The `im` crate will be used to store the informations.
+The `im` crate will be used to store the global informations.
 
 ## Primitive Objects
 These are the primitive Rust elements that will help to
 define Clojure core library.
-* [Primitive enum](Primitive)
-* [Keyword](Keyword)
+* [Keywords](Keywords)
+* [Global Rust Objects](RustObj)
+* [Object](Object)
+* [Protocol](Protocol)
 * [Class](Class)
   * [Member](Member)
-  * [Method](Method)
-  * [Implementation](Implementation)
-* [Protocol](Protocol)
-* [Function](Function) 
-* [Object](Object)
-* [Global Definitions](State)
+  * [Function](Function) 
+    * [Implementation](Implementation)
