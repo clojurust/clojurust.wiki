@@ -11,6 +11,6 @@ Here is the documentation about Clojurust developement.
 * [Define an internal object model](Internal)
 * [Translate Clojure java code to Rust.](Translate)
 * [Test a way to have an interpreter of Clojure code.](Interpreter)
-* [Test a way to have a VM based on a FORTH system.](VM)
+* [Test a way to have a VM based on a stack machine.](VM)
 * [Test a way to dynamically compile Clojure code in machine code.](MachineCode)
 * [Test a way to create Rust code to compile Clojure code.](RustCompiler)

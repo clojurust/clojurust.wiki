@@ -10,6 +10,6 @@
       * [Implementation](Implementation)
 * [Translation](Translate)
 * [Clojure Interpreter](Interpreter)
-* [Virtual Machine in FORTH](VM)
+* [Virtual Stack Machine](VM)
 * [Machine Code](MachineCode)
 * [Rust Compiler](RustCompiler)
