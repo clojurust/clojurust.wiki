@@ -4,6 +4,7 @@
   * [Global Rust Objects](RustObj)
   * [Object](Object)
   * [Protocol](Protocol)
+    * [Prototype](Prototype)
   * [Class](Class)
     * [Member](Member)
     * [Function](Function) 
