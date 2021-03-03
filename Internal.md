@@ -17,9 +17,9 @@ Used to ease the Clojure Rust core, cxrates, and dynamic binding.
 The created structures are documented in the source code and so
 accessible in the rust documentation of the clojurust crate.
 
-This temporary wiki will be integrated in the Rust documentation as 
+This temporary wiki will be integrated in the Rust documentation as
 in envolve in a more definitive version. This wiki is a description of
-moving ideas, with history. It will perhaps be kept as is, as a 
+moving ideas, with history. It will perhaps be kept as is, as a
 representation of the project structure.
 
 ## Collections: Vector, Map, Set
@@ -34,5 +34,5 @@ define Clojure core library.
 * [Protocol](Protocol)
 * [Class](Class)
   * [Member](Member)
-  * [Function](Function) 
+  * [Function](Function)
     * [Implementation](Implementation)

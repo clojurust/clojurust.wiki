@@ -9,7 +9,7 @@
   * [clojure::lang](Internal)
     * [Protocol](Protocol)
       * [Prototype](Prototype)
-    * [Function](Function) 
+    * [Function](Function)
       * [Implementation](Implementation)
 * [Clojure Interpreter](Interpreter)
 * [Virtual Stack Machine](VM)

@@ -6,4 +6,3 @@ This represents an actual anonymous function with one arity, perhaps with ending
 ## API
 
 ## Implementation details
-
